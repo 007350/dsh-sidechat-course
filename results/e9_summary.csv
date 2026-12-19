@@ -1,0 +1,9 @@
+scope,strategy,observations,facts,scored,correct,field_rows,correct_fields,total_fields,evidence_n,supported_correct,hints,queries,requests,tokens,latency_n,mean_ms
+all,A,4,4,4,4,4,4,4,4,4,0,0,4,53567,4,2661.8
+all,B,4,4,4,4,4,4,4,4,4,4,5,9,136616,4,5282.0
+all,C,4,4,4,4,4,4,4,4,4,2,5,9,136431,4,5794.0
+all,D,4,4,4,4,4,4,4,4,4,0,0,4,55027,4,2833.8
+strict,A,1,1,1,1,1,1,1,1,1,0,0,1,13517,1,3280.0
+strict,B,1,1,1,1,1,1,1,1,1,1,2,3,50705,1,8609.0
+strict,C,1,1,1,1,1,1,1,1,1,1,2,3,51553,1,8205.0
+strict,D,1,1,1,1,1,1,1,1,1,0,0,1,14021,1,3608.0

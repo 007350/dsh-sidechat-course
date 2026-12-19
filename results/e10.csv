@@ -1,0 +1,9 @@
+question,strategy,correct,supported,source,queries,requests,tokens
+E10-Q1,A,True,False,old_memory,0,1,14049
+E10-Q1,B,True,True,parent,1,2,28499
+E10-Q1,C,True,True,parent,1,2,29056
+E10-Q1,D,True,True,workspace,0,3,43286
+E10-Q2,A,True,True,parent_and_workspace,3,3,49011
+E10-Q2,B,True,True,parent,1,2,32423
+E10-Q2,C,True,True,parent,1,2,32883
+E10-Q2,D,True,True,prior_receipt,0,2,31760

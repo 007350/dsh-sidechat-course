@@ -1,0 +1,5 @@
+question,round,attempt,start,end,pre_growth,strict,exclusion,dispatch,new_tools,A_queries,A_hint,B_queries,B_hint,C_queries,C_hint,D_queries,D_hint,D_build_ms,D_full_reads,D_cache_hit_inferred
+E9-Q1,1,1,25,25,True,False,no_confirmed_in_round_growth,DABC,0,0,False,1,True,1,True,0,False,2.361,1,
+E9-Q2,2,1,25,25,False,False,"no_confirmed_pre_growth,no_confirmed_in_round_growth",BDAC,0,0,False,1,True,1,False,0,False,0.036,0,True
+E9-Q3,3,1,25,27,False,False,no_confirmed_pre_growth,CADB,0,0,False,1,True,1,False,0,False,0.018,0,True
+E9-Q4-RECOVERY,4,1,60,80,True,True,,DABC,12,0,False,2,True,2,True,0,False,9.583,1,

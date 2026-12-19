@@ -1,0 +1,22 @@
+{
+  "analysis_completed": true,
+  "observations": 68,
+  "budgets": {
+    "1": {
+      "observed": 83,
+      "limit": 100,
+      "overage": 0,
+      "within_limit": true,
+      "title_coverage": "not_separately_reported"
+    },
+    "2": {
+      "observed": 103,
+      "limit": 100,
+      "overage": 3,
+      "within_limit": false,
+      "title_coverage": "counted"
+    }
+  },
+  "e9_rounds": 4,
+  "e9_strict": 1
+}
