@@ -1,0 +1,4 @@
+[
+  {"id":"E2-A","phase":"E2","strategy":"A","fullyCorrect":"false","correctFields":0,"totalFields":2,"modelRequests":3,"recentCalls":0,"searchCalls":1,"detailCalls":0,"totalTokens":77,"totalLatencyMs":0},
+  {"id":"E4-Q1-A","phase":"E4","strategy":"A","fullyCorrect":null,"modelRequests":1,"recentCalls":0,"searchCalls":0,"detailCalls":0,"totalTokens":19}
+]
